@@ -1,0 +1,12 @@
+{
+  "name": "agent-playbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sample repo showing a portable AI-agent setup for Cursor and Claude Code",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check.mjs"
+  }
+}

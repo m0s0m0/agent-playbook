@@ -1,0 +1,10 @@
+{
+  "setup-worktree-unix": [
+    "cp \"$ROOT_WORKTREE_PATH/.env\" .env 2>/dev/null || true",
+    "npm install --silent"
+  ],
+  "setup-worktree-windows": [
+    "if (Test-Path \"$env:ROOT_WORKTREE_PATH\\.env\") { Copy-Item \"$env:ROOT_WORKTREE_PATH\\.env\" .env }",
+    "npm install --silent"
+  ]
+}

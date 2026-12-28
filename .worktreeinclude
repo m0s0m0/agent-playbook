@@ -1,0 +1,4 @@
+# Untracked local files to copy into every new worktree.
+# Claude Code reads this when it creates a worktree; scripts/wt-new.sh reads it too.
+# One path per line (gitignore-style). Never list files you wouldn't want an agent to see.
+.env

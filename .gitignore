@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Personal agent settings: never commit
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Worktrees Claude Code creates inside the repo
+.claude/worktrees/
+
+# Logs from scripts/parallel-claude.sh
+.agent-logs/
